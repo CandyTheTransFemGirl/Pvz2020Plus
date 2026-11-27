@@ -27,6 +27,8 @@ jobs:
               out = Path('Data/ExtractedWiki') / name
               out.mkdir(parents=True, exist_ok=True)
               msg = BytesParser(policy=policy.default).parsebytes(p.read_bytes())
+              import json
+              assets = {}
               for i, part in enumerate(msg.walk()):
                   data = part.get_payload(decode=True)
                   if not data: continue
@@ -42,6 +44,8 @@ jobs:
                       ext = typ.split('/')[1].replace('jpeg','jpg').replace('svg+xml','svg')
                       if not re.fullmatch(r'[a-z0-9]+',ext): continue
                       (out / f'image_{i}.{ext}').write_bytes(data)
+                      if part.get('Content-Location'): assets[str(part['Content-Location'])] = str(out / f'image_{i}.{ext}')
+              (out / 'assets.json').write_text(json.dumps(assets,indent=2))
           PY
       - name: Import Almanac data
         run: python scripts/import_wiki.py
@@ -49,6 +53,6 @@ jobs:
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add Data/ExtractedWiki Data/wiki-import-report.json plants.json zombies.json locations.json
+          git add Data/ExtractedWiki Data/wiki-import-report.json plants.json zombies.json locations.json portraits.json
           git diff --cached --quiet || git commit -m "Extract saved wiki pages"
           git push
