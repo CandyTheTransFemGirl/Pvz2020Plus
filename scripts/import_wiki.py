@@ -99,3 +99,20 @@ for x in db['zombies']+db['plants']:
 db['locations'].sort(key=lambda x:x.get('unlockFloor',999))
 for k,p in files.items():p.write_text(json.dumps(db[k],indent=2,ensure_ascii=False)+'\n')
 Path('Data/wiki-import-report.json').write_text(json.dumps(report,indent=2,ensure_ascii=False)+'\n')
+
+# Only use explicitly named portrait assets, never arbitrary gallery images.
+from urllib.parse import unquote,urlparse
+portrait_file=Path('portraits.json')
+portraits=json.loads(portrait_file.read_text()) if portrait_file.exists() else {}
+for kind in ('plants','zombies'):
+    for x in db[kind]:
+        if not x.get('wikiSource'):continue
+        manifest=Path(x['wikiSource']).parent/'assets.json'
+        if not manifest.exists():continue
+        candidates=set()
+        for url,path in json.loads(manifest.read_text()).items():
+            filename=unquote(urlparse(url).path).lower()
+            if 'portrait' in filename and norm(x['name']) in norm(filename):
+                candidates.add(path)
+        if len(candidates)==1:portraits[x['id']]=next(iter(candidates))
+portrait_file.write_text(json.dumps(portraits,indent=2)+'\n')
