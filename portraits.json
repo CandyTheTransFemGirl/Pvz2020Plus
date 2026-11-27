@@ -90,19 +90,6 @@
       1728
     ]
   },
-  "pushywillow": {
-    "atlas": "Plant_Cards_Textures.webp",
-    "viewBox": [
-      172.8,
-      729,
-      172.8,
-      110
-    ],
-    "sheet": [
-      864,
-      1728
-    ]
-  },
   "pea": {
     "atlas": "Plant_Cards_Textures.webp",
     "viewBox": [
@@ -197,7 +184,7 @@
   "caramel_popcorn": {
     "atlas": "Plant_Cards_Textures.webp",
     "viewBox": [
-      518.4000000000001,
+      691.2,
       950,
       172.8,
       112
@@ -249,8 +236,8 @@
   "chard_guard": {
     "atlas": "Plant_Cards_Textures.webp",
     "viewBox": [
-      691.2,
-      1062,
+      518.4000000000001,
+      1508,
       172.8,
       112
     ],
@@ -418,10 +405,10 @@
   "lightning_reed": {
     "atlas": "Plant_Cards_Textures.webp",
     "viewBox": [
-      518.4000000000001,
-      1508,
       172.8,
-      112
+      729,
+      172.8,
+      110
     ],
     "sheet": [
       864,
@@ -507,5 +494,18 @@
     ]
   },
   "lateboomer": "Data/ExtractedWiki/Late_Boomer/image_9.webp",
-  "powerwalker": "Data/ExtractedWiki/Power_Walker/image_14.webp"
+  "powerwalker": "Data/ExtractedWiki/Power_Walker/image_14.webp",
+  "bonk_choy": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      691.2,
+      1062,
+      172.8,
+      112
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  }
 }
