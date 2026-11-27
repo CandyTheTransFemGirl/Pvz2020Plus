@@ -467,32 +467,8 @@
       1728
     ]
   },
-  "basic": {
-    "atlas": "1280px-Zombie_Cards_Textures_2.webp",
-    "viewBox": [
-      243,
-      444,
-      80,
-      123
-    ],
-    "sheet": [
-      1248,
-      1248
-    ]
-  },
-  "cone": {
-    "atlas": "1280px-Zombie_Cards_Textures_2.webp",
-    "viewBox": [
-      932,
-      628,
-      81,
-      123
-    ],
-    "sheet": [
-      1248,
-      1248
-    ]
-  },
+  "basic": "Data/MainGameAssets/Zombies/Browncoat_Zombie_PvZ3_portrait.png",
+  "cone": "Data/MainGameAssets/Zombies/Conehead_PvZ3_portrait.png",
   "lateboomer": "Data/ExtractedWiki/Late_Boomer/image_9.webp",
   "powerwalker": "Data/ExtractedWiki/Power_Walker/image_14.webp",
   "bonk_choy": {
@@ -507,5 +483,9 @@
       864,
       1728
     ]
-  }
+  },
+  "bucket": "Data/MainGameAssets/Zombies/Buckethead_PvZ3_portrait.png",
+  "flag": "Data/MainGameAssets/Zombies/Flag_Zombie_PvZ3_portrait.png",
+  "garg": "Data/MainGameAssets/Zombies/Gargantuar_PvZ3_portrait.png",
+  "imp": "Data/MainGameAssets/Zombies/Imp_PvZ3_portrait.png"
 }
