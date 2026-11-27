@@ -1,0 +1,51 @@
+name: Extract saved wiki pages
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '**.mht'
+      - '.github/workflows/extract-mht.yml'
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install beautifulsoup4
+      - name: Extract archives
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from email import policy
+          from email.parser import BytesParser
+          from bs4 import BeautifulSoup
+          import re
+          for p in Path('.').rglob('*.mht'):
+              name = re.sub(r'[^a-zA-Z0-9_-]+','_',p.name.split(' - ')[0]).strip('_')
+              out = Path('Data/ExtractedWiki') / name
+              out.mkdir(parents=True, exist_ok=True)
+              msg = BytesParser(policy=policy.default).parsebytes(p.read_bytes())
+              for i, part in enumerate(msg.walk()):
+                  data = part.get_payload(decode=True)
+                  if not data: continue
+                  typ = part.get_content_type()
+                  if typ == 'text/html':
+                      html = data.decode(part.get_content_charset() or 'utf-8',errors='replace')
+                      soup = BeautifulSoup(html,'html.parser')
+                      (out / f'page_{i}.html').write_text(html,encoding='utf-8')
+                      for tag in soup(['script','style']): tag.decompose()
+                      article = soup.select_one('.mw-parser-output') or soup
+                      (out / f'page_{i}.txt').write_text(article.get_text('\n',strip=True),encoding='utf-8')
+                  elif typ.startswith('image/'):
+                      ext = typ.split('/')[1].replace('jpeg','jpg').replace('svg+xml','svg')
+                      if not re.fullmatch(r'[a-z0-9]+',ext): continue
+                      (out / f'image_{i}.{ext}').write_bytes(data)
+          PY
+      - name: Commit extracted files
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add Data/ExtractedWiki
+          git diff --cached --quiet || git commit -m "Extract saved wiki pages"
+          git push
