@@ -107,5 +107,23 @@
   "notes": "Unspecified plant columns are provisional; stats carried from chat.",
   "history": [],
   "globalChat": [],
-  "updates": []
+  "updates": [],
+  "records": {
+    "pea": {
+      "owned": true,
+      "seen": true,
+      "level": 1
+    },
+    "nut": {
+      "owned": true,
+      "seen": true,
+      "level": 1
+    },
+    "cone": {
+      "seen": true
+    },
+    "basic": {
+      "seen": true
+    }
+  }
 }
