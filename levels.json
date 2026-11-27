@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "rows": 5,
+    "columns": 8,
+    "startingBrains": 50,
+    "zombies": [
+      "basic",
+      "cone"
+    ],
+    "victory": "One zombie reaches the house"
+  }
+]
