@@ -139,7 +139,6 @@
     "damage": 8000,
     "interval": 3,
     "speed": 30,
-    "hpApproximate": true,
     "element": "Normal",
     "traits": [
       "Brute",
@@ -150,14 +149,12 @@
     "levelStats": {
       "1": {
         "hp": 2800,
-        "hpApproximate": true,
         "damage": 8000,
         "interval": 3,
         "speed": 30
       },
       "7": {
         "hp": 13500,
-        "hpApproximate": true,
         "damage": 38600,
         "interval": 3,
         "speed": 30

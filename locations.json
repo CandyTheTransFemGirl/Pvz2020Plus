@@ -1,1 +1,217 @@
-[]
+[
+  {
+    "id": "player_s_house",
+    "name": "Player's House",
+    "wikiSource": "Data/ExtractedWiki/Player_s_House_Plants_vs_Zombies_3/page_1.txt",
+    "description": "English\nYour House\nGerman\nDein Haus\nSpanish\nTu casa\nLatin American Spanish\nTu casa\nNeutral Spanish\nTu casa\nFrench\nVotre maison\nIndonesian\nRumah Kamu\nItalian\nLa tua casa\nJapanese\nキミの家\nKimi no Ie\nKorean\n집\nJib\nMalay\nRumah Anda\nDutch\nJouw huis\nBrazilian Portuguese\nSua Casa\nRussian\nВаш дом\nVash dom\nSwedish\nDitt hus\nThai\nบ้านของคุณ\nB̂ān k̄hxng khuṇ\nVietnamese\nNhà bạn\nChinese\n自己的家\nZìjǐ de Jiā",
+    "associatedZombies": [
+      "Browncoat Zombie",
+      "Conehead",
+      "Buckethead",
+      "Flag Zombie",
+      "Imp",
+      "Gargantuar",
+      "Late Boomer"
+    ],
+    "seedRewards": [
+      "Peashooter",
+      "Wall-Nut",
+      "Flak Seed",
+      "Bamboo Shoots"
+    ],
+    "unlockFloor": 1,
+    "trick": "None"
+  },
+  {
+    "id": "taco_park",
+    "name": "Taco Park",
+    "wikiSource": "Data/ExtractedWiki/Taco_Park/page_1.txt",
+    "description": "English\nTaco Park\nGerman\nTaco-Park\nSpanish\nParque Taco\nLatin American Spanish\nParque Taco\nNeutral Spanish\nParque Taco\nFrench\nParc Taco\nIndonesian\nTaman Taco\nItalian\nParco Taco\nJapanese\nタコス公園\nTakosu Kōen\nKorean\n타코 공원\nTako Gong-won\nMalay\nTaman Taco\nDutch\nTacopark\nBrazilian Portuguese\nParque dos Tacos\nRussian\nПарк тако\nPark tako\nSwedish\nTacoparken\nThai\nสวน Taco\nS̄wn Taco\nVietnamese\nCông Viên Taco\nSimplified Chinese\n玉米卷公园\nYùmǐjuǎn Gōngyuán\nTaco Park\nTraditional Chinese\n玉米捲公園\nYùmǐjuǎn Gōngyuán\nTaco Park",
+    "associatedZombies": [
+      "Balloon Zombie",
+      "Power Walker",
+      "Dog Walker",
+      "Pigeon Feeder",
+      "Zombie Pigeon"
+    ],
+    "seedRewards": [
+      "Cabbage-Pult",
+      "Kernel-Pult",
+      "Pine Needler",
+      "Snapdragon"
+    ],
+    "unlockFloor": 4,
+    "trick": "Pigeon Plunge"
+  },
+  {
+    "id": "green_screens_theater",
+    "name": "Green Screens Theater",
+    "wikiSource": "Data/ExtractedWiki/Green_Screens_Theater/page_1.txt",
+    "description": "English\nGreen Screens Theater\nFrench\nCinéma Écrans verts\nV\n·\nT\n·\nE\nAreas\nPlants vs. Zombies\nPlayer's House\nDay\n·\nNight\n·\nPool\n·\nFog\n·\nRoof\n(\nNight Roof\n)\nOther\nZen Garden\n(\nMushroom Garden\n·\nAquarium Garden\n·\nTree of Wisdom\n)\n·\nCrazy Dave's Twiddydinkies\nPlants vs. Zombies: Endless Edition\nAdventure Mode\nThe Zombies Are Coming\n·\nNightfall\n·\nBackyard Emergency\n·\nFog\n·\nRoof Battle\n(\nNight Roof\n)\nJourney to the West\nThe Land Demon\nWar of the Spider Woman\n(\nDave's Backyard Garden\n)\n·\nThree Fights With Skeleton Demon\n·\nSubdue the Yellow-Browed Monster\n·\nOutsmart the Fire Child\n·\nBattle of the Ox-Demon\nThe Sea Demon\nFight the Sea Demons\n·\nBrave the Dragon King's Palace\nPlants vs. Zombies: Great Wall Edition\nAdventure Mode\nDay\n·\nNight\n·\nPool\n·\nFog\n·\nRoof\n(\nNight Roof\n)\nSurvival\nThe Great Wall\n(\nNight\n)\n·\nRural Backyard\nJourney to the West\nWar of the Spider Woman\n·\nThree Fights With Skeleton Demon\n·\nSubdue the Yellow-Browed Monster\n·\nOutsmart the Fire Child\n·\nBattle of the Ox-Demon\nPlants vs. Zombies: Original Edition\nAdventure Mode\nDay\n·\nNight\n·\nPool\n·\nFog\n·\nRoof\n(\nNight Roof\n)\nJourney to the West\nWar of the Spider Woman\n·\nThree Fights With Skeleton Demon\n·\nSubdue the Yellow-Browed Monster\n·\nOutsmart the Fire Child\nCreativity Mode\nTreasure Island\n·\nUnsodded Night\nPlants vs. Zombies Adventures\nPlayer's Town\nStarting Area\n·\nThe Plantagon Lot\n·\nThe Workshop Lot\n·\nThe Car Lot\n·\nThe Post Office Lot\n·\nThe Cafe Lot\n·\nThe Fire Station Lot\n·\nThe Flaming Lot\n·\nThe Police Station Lot\n·\nThe Bamboo Lot\n·\nThe Fitness Lot\n·\nThe Chilly Lot\n·\nThe Sunny Lot\n·\nThe Unlucky Lot\nRoad Trip\nThe Boonies\n·\nDire Spires\n·\nCadaver Cavern\n·\nPark-n-Perish\n·\nKilljoy Park\n·\nSweaty Palms\n·\nU of Z\n·\nFrostbite Falls\n·\nMildew Meadow\n·\nGrey Matter Gardens\n·\nThe Sever Glades\n·\nThe Sand Dooms\n·\nZombitorium Manor\nPlants vs. Zombies 2\nAdventure Mode\nAncient Egypt\n·\nPirate Seas\n·\nWild West\n·\nFrostbite Caves\n·\nLost City\n·\nFar Future\n·\nDark Ages\n·\nNeon Mixtape Tour\n·\nJurassic Marsh\n·\nBig Wave Beach\n·\nModern Day\nThymed Events\nPlayer's House\n·\nThe Zombosseum\n·\nZCorp Takeover\nOther\nPenny's Pursuit\n·\nArena\n·\nZen Garden\nPlants vs. Zombies 2\n(Chinese version)\nGalaxy\nAncient Egypt\n·\nPirate Seas\n·\nWild West\n·\nKongfu World\n·\nFar Future\n·\nDark Ages\n(\nFright Theater\n)\n·\nBig Wave Beach\n·\nFrostbite Caves\n·\nSky City\n·\nLost City\n·\nNeon Mixtape Tour\n·\nJurassic Marsh\n·\nModern Day\n·\nSteam Ages\n·\nRenaissance Ages\n·\nHeian Ages\n·\nUnderwater World\n·\nMoon BaseZ\nSecret Realms\nFairy Forest\n·\nHaunting Halloween\n·\nCelebrating Spring Festival\n·\nChildren's Playpark\n·\nParkour Party\n·\nAnniversary Carnival Party\n·\nFrostbite Caves Resurgence\n·\nAuspicious Snow Welcomes Spring\n·\nWalking in the Snow to Seek Spring\n·\nSpeed Racing\n·\nParallel Universe No. 42\n·\nParallel Universe No. 41\n·\nZCorp Takeover\n·\nFeastivus Party\n·\nUnderground Palace\n·\nRoman Glory\nCompetitive\nBattle\n·\nEndless Challenge\n·\nArena\n·\nPenny's Pursuit\n·\nMemory Lane\n·\nCreative Courtyard\n·\nPvP Mode\n·\nZtalemate Escape\n·\nExpedition Gate\nPlants vs. Zombies Online\nWorlds\nQin Shi Huang Mausoleum\n·\nAncient Egypt\n·\nPirate Seas\n·\nFar Future\n·\nEast Sea Dragon Palace\nPlants vs. Zombies: All Stars\nWorlds\nAmerican Suburbs\n·\nPrimitive Tribe\n·\nThe Great Wall\n·\nAncient Egypt\n·\nPirate Seas\n·\nWild West\n·\nKongfu World\n·\nJourney to the West\n·\nViking World\n·\nFar Future\n·\nDark Ages\n·\nNeon Mixtape Tour\nOther\nRanked Mode\n·\nDave Cup\nPlants vs. Zombies 3\nMain\nNeighborville\n·\nCampground\n·\nVolcano\n·\nSewers\n·\nBegonia Boulevard\nPre-2021\nBlocks\nYour House\n·\nTaco Park\n·\nGreen Screens Theater\n·\nDave's Workshop\n·\nJubilee Nightclub\n·\nSunnyfield Farm\n·\nSilicorn Lab\n·\nShallot Graveyard\n·\nBBQ Beach\n·\nMulchburger Fast Food\n·\nSavings & Lawn Bank\nOther\nDevour Tower\nPlants vs. Zombies 3 (Chinese version)\nAdventure\nSpring Camping\n·\nSummer Splashing\n·\nAutumn Fishing\n·\nWinter Snow Viewing\n·\nStreet Corner Strolling\n·\nSummer Rainbow\n·\nPurple Fog Invasion\n·\nWinter Conspiracy\n·\nSunset Campsite\n·\nLate-night Research\n·\nFog City Racing\n·\nMorning Mist Expedition\n·\nLava Barbecue\n·\nAutumn Leaves Ablaze\n·\nSky Garden\n·\nKite Experiment\n·\nVolcanic Hot Springs\n·\nSnowballs in Flight\n·\nRooftop Maple Viewing\n·\nSweet Summer\n·\nExtreme Winter Training\n·\nLantern Night Fishing\n·\nScorching Lava\n·\nFloodlit Football Field\n·\nChasing Light Through the Fog\n·\nPenalty Kick Specialist\n·\nRelaxing Beach\n·\nLightning Experiment\n·\nOutsmart the Ghost\n·\nStar of the Pitch\n·\nSeaside Sandcastle\n·\nSupermarket Shenanigans\nWorld Adventure\nWild Campground\n·\nUrban District\n·\nResearch Institute\nThemed Events\nChrono Fortress\n·\nHalloween Night of Wonders\n·\nTurkey's Revenge\n·\nBlizzard Approachez\n·\nSpring Festival Celebration\nRemoved\nDave's House\n·\nSpacetime Strongholds",
+    "associatedZombies": [
+      "Donut Roller",
+      "Actor Zombie",
+      "Hot Dog Imp",
+      "Cell Phone Zombie"
+    ],
+    "seedRewards": [
+      "Blockbuster",
+      "Bonk Choy",
+      "Starfruit",
+      "Buttercup"
+    ],
+    "unlockFloor": 7,
+    "trick": "Wiener Tornado"
+  },
+  {
+    "id": "dave_s_workshop",
+    "name": "Dave's Workshop",
+    "wikiSource": "Data/ExtractedWiki/Dave_s_Workshop/page_1.txt",
+    "description": "English\nDave's Workshop\nFrench\nAtelier de Dave",
+    "associatedZombies": [
+      "Taco Imp",
+      "Plunger Zombie",
+      "Miner Threat",
+      "Rocket Scientist"
+    ],
+    "seedRewards": [
+      "Dogwood",
+      "Spikeweed",
+      "Squash"
+    ],
+    "unlockFloor": 10,
+    "trick": "None"
+  },
+  {
+    "id": "jubilee_nightclub",
+    "name": "Jubilee Nightclub",
+    "wikiSource": "Data/ExtractedWiki/Jubilee_Nightclub/page_1.txt",
+    "description": "Makes your Cherry Bombs more powerful!\nSpecial Feature\nJubilee Nightclub's special feature was that, when upgraded, it increased the damage that\nCherry Bomb\ndid to zombies.",
+    "associatedZombies": [
+      "Disco Zombie",
+      "Backup Dancer",
+      "Fog Machine Zombie",
+      "MC Zom-B"
+    ],
+    "seedRewards": [
+      "Shuffle Truffle",
+      "Lemon-Aid",
+      "Bonk Choy",
+      "Lightning Reed"
+    ],
+    "unlockFloor": 13,
+    "trick": "Dance Off"
+  },
+  {
+    "id": "sunnyfield_farm",
+    "name": "Sunnyfield Farm",
+    "wikiSource": "Data/ExtractedWiki/Sunnyfield_Farm/page_1.txt",
+    "description": "Gives extra sun at the start of each battle!\nSpecial Feature\nSunnyfield Farm's special feature is that, when upgraded, it increased the amount of sun that the player starts with at the beginning of a battle.",
+    "associatedZombies": [
+      "Pitchfork Zombie",
+      "Chicken Wrangler",
+      "Zombie Chicken",
+      "Outhouse Zombie"
+    ],
+    "seedRewards": [
+      "Potato Mine",
+      "Ragweed",
+      "Sweet Potato"
+    ],
+    "unlockFloor": 16,
+    "trick": "Fertilizer Geyser"
+  },
+  {
+    "id": "silicorn_lab",
+    "name": "Silicorn Lab",
+    "wikiSource": "Data/ExtractedWiki/Silicorn_Lab/page_1.txt",
+    "description": "Produces Flasks to upgrade your plants' Plant Food abilities!\nSpecial Feature\nSilicorn Lab's special feature was that it produced\nFlasks\nfor the player. When upgraded, it increased the amount of Flasks that it produced.",
+    "associatedZombies": [
+      "Jetpack Zombies",
+      "Impfinity Clone",
+      "Zombot Drone",
+      "Zombot Drone Engineer"
+    ],
+    "seedRewards": [
+      "Caramel Popcorn",
+      "Butternut Squash",
+      "Gravitree"
+    ],
+    "unlockFloor": 19,
+    "trick": "Jetpack Attack"
+  },
+  {
+    "id": "shallot_graveyard",
+    "name": "Shallot Graveyard",
+    "wikiSource": "Data/ExtractedWiki/Shallot_Graveyard/page_1.txt",
+    "description": "Regains percentage of a plant's sun cost when using the Shovel!\nSpecial Feature\nFile:Shallot Graveyard Info.jpg\nShallot Graveyard's special feature was that it refunds a fraction of a plant's sun cost when said plant was dug up. It also lowered the cooldown time on the\nShovel\n.\nBuilding Level\nSun Regained\nShovel Cooldown\nLevel 1\n20%\n5 sec.\nLevel 2\n40%\n4 sec.\nLevel 3\n60%\n3 sec.\nLevel 4\n80%\n2 sec.",
+    "associatedZombies": [
+      "Skeleton Zombie",
+      "Coffin Zombie",
+      "Gravedigger",
+      "Funeral Crashers"
+    ],
+    "seedRewards": [
+      "Puff-Shroom",
+      "Night Cap",
+      "Flak Seed"
+    ],
+    "unlockFloor": 22,
+    "trick": "Grave Danger"
+  },
+  {
+    "id": "bbq_beach",
+    "name": "BBQ Beach",
+    "wikiSource": "Data/ExtractedWiki/BBQ_Beach/page_1.txt",
+    "description": "BBQ Beach’s Area Theme",
+    "associatedZombies": [
+      "Shark Zombie",
+      "Sunbather Zombie",
+      "Flamingo Rider",
+      "Sharktronic Sand Sub"
+    ],
+    "seedRewards": [
+      "Melon-Pult",
+      "Sawgrass",
+      "Aloe Vera"
+    ],
+    "unlockFloor": 25,
+    "trick": "Feeding Frenzy"
+  },
+  {
+    "id": "mulchburger_fast_food",
+    "name": "Mulchburger Fast Food",
+    "wikiSource": "Data/ExtractedWiki/Mulchburger_Fast_Food/page_1.txt",
+    "description": "Gives a chance to Supercharge a plant when you play it, so your next plant of that type gets free Plant Food!\nSpecial Feature\nMulchburger Fast Food's special feature was that it had a chance of giving a plant a Supercharge, making it use its Plant Food ability when planted. When upgraded, it increased the chance of a plant getting a Supercharge.",
+    "associatedZombies": [
+      "Ketchup Carrier",
+      "Hot Dog Vendor",
+      "Pizza Delivery Zombie",
+      "King of the Grill"
+    ],
+    "seedRewards": [
+      "Snow Pea",
+      "Chomper",
+      "Pushywillow"
+    ],
+    "unlockFloor": 29
+  },
+  {
+    "id": "savings_lawn_bank",
+    "name": "Savings & Lawn Bank",
+    "wikiSource": "Data/ExtractedWiki/Savings_Lawn_Bank/page_1.txt",
+    "description": "Generates coins to use to upgrade your plants and buildings!\nSpecial Feature\nSavings & Lawn Bank's special feature was that it produced coins for the player. When upgraded, it increased the number of coins that are produced",
+    "associatedZombies": [
+      "Firewall Zombie",
+      "Robber Imp",
+      "Crossing Guard",
+      "Jackhammer Zombie"
+    ],
+    "seedRewards": [
+      "Chard Guard",
+      "Gloom-Shroom",
+      "Kalestorm"
+    ],
+    "unlockFloor": 33
+  }
+]
