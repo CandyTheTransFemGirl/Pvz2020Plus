@@ -6,7 +6,16 @@
     "brains": 25,
     "damage": 100,
     "interval": 1,
-    "speed": 26
+    "speed": 26,
+    "levelStats": {
+      "1": {
+        "hp": 190,
+        "damage": 100,
+        "interval": 1,
+        "speed": 26
+      }
+    },
+    "wikiSource": "Data/ExtractedWiki/Basic_Zombie_Plants_vs_Zombies_3/page_1.txt"
   },
   {
     "id": "cone",
@@ -30,7 +39,24 @@
     "reduction": 10,
     "traits": [
       "Armored"
-    ]
+    ],
+    "levelStats": {
+      "1": {
+        "hp": 190,
+        "damage": 100,
+        "interval": 1,
+        "speed": 26,
+        "armor": 450
+      },
+      "3": {
+        "hp": 321,
+        "damage": 169,
+        "interval": 1,
+        "speed": 26,
+        "armor": 760
+      }
+    },
+    "wikiSource": "Data/ExtractedWiki/Buckethead_Plants_vs_Zombies_3/page_1.txt"
   },
   {
     "id": "flag",
@@ -43,7 +69,17 @@
     "element": "Normal",
     "traits": [
       "Support"
-    ]
+    ],
+    "levelStats": {
+      "1": {
+        "hp": 190,
+        "damage": 100,
+        "interval": 1,
+        "speed": 26,
+        "speedBuff": 30
+      }
+    },
+    "wikiSource": "Data/ExtractedWiki/Flag_Zombie_Plants_vs_Zombies_3/page_1.txt"
   },
   {
     "id": "imp",
@@ -55,7 +91,16 @@
     "element": "Normal",
     "traits": [
       "Fast"
-    ]
+    ],
+    "levelStats": {
+      "1": {
+        "hp": 95,
+        "damage": 150,
+        "interval": 1,
+        "speed": 44
+      }
+    },
+    "wikiSource": "Data/ExtractedWiki/Imp_Plants_vs_Zombies_3/page_1.txt"
   },
   {
     "id": "balloon",
@@ -68,7 +113,24 @@
     "element": "Hot",
     "traits": [
       "Flying"
-    ]
+    ],
+    "levelStats": {
+      "1": {
+        "hp": 230,
+        "damage": 100,
+        "interval": 1,
+        "speed": 26,
+        "flyingSpeed": 30
+      },
+      "3": {
+        "hp": 389,
+        "damage": 169,
+        "interval": 1,
+        "speed": 26,
+        "flyingSpeed": 30
+      }
+    },
+    "wikiSource": "Data/ExtractedWiki/Balloon_Zombie_Plants_vs_Zombies_3/page_1.txt"
   },
   {
     "id": "garg",
@@ -84,7 +146,24 @@
       "Crushing",
       "Imp Thrower",
       "Minesweeper"
-    ]
+    ],
+    "levelStats": {
+      "1": {
+        "hp": 2800,
+        "hpApproximate": true,
+        "damage": 8000,
+        "interval": 3,
+        "speed": 30
+      },
+      "7": {
+        "hp": 13500,
+        "hpApproximate": true,
+        "damage": 38600,
+        "interval": 3,
+        "speed": 30
+      }
+    },
+    "wikiSource": "Data/ExtractedWiki/Gargantuar_Plants_vs_Zombies_3/page_1.txt"
   },
   {
     "id": "lateboomer",
@@ -93,7 +172,16 @@
     "damage": 3000,
     "interval": 1,
     "speed": 26,
-    "element": "Normal"
+    "element": "Normal",
+    "levelStats": {
+      "1": {
+        "hp": 270,
+        "damage": 3000,
+        "interval": 1,
+        "speed": 26
+      }
+    },
+    "wikiSource": "Data/ExtractedWiki/Late_Boomer/page_1.txt"
   },
   {
     "id": "powerwalker",
@@ -105,6 +193,15 @@
     "element": "Electric",
     "traits": [
       "Fast"
-    ]
+    ],
+    "levelStats": {
+      "1": {
+        "hp": 190,
+        "damage": 100,
+        "interval": 1,
+        "speed": 60
+      }
+    },
+    "wikiSource": "Data/ExtractedWiki/Power_Walker/page_1.txt"
   }
 ]

@@ -1,0 +1,94 @@
+[
+  {
+    "source": "Data/ExtractedWiki/Balloon_Zombie_Plants_vs_Zombies_3/page_1.txt",
+    "id": "balloon",
+    "stats": {
+      "hp": 230,
+      "damage": 100,
+      "interval": 1,
+      "speed": 26,
+      "flyingSpeed": 30
+    },
+    "conflicts": {}
+  },
+  {
+    "source": "Data/ExtractedWiki/Basic_Zombie_Plants_vs_Zombies_3/page_1.txt",
+    "id": "basic",
+    "stats": {
+      "hp": 190,
+      "damage": 100,
+      "interval": 1,
+      "speed": 26
+    },
+    "conflicts": {}
+  },
+  {
+    "source": "Data/ExtractedWiki/Buckethead_Plants_vs_Zombies_3/page_1.txt",
+    "id": "bucket",
+    "stats": {
+      "hp": 190,
+      "damage": 100,
+      "interval": 1,
+      "speed": 26,
+      "armor": 450
+    },
+    "conflicts": {}
+  },
+  {
+    "source": "Data/ExtractedWiki/Flag_Zombie_Plants_vs_Zombies_3/page_1.txt",
+    "id": "flag",
+    "stats": {
+      "hp": 190,
+      "damage": 100,
+      "interval": 1,
+      "speed": 26,
+      "speedBuff": 30
+    },
+    "conflicts": {}
+  },
+  {
+    "source": "Data/ExtractedWiki/Gargantuar_Plants_vs_Zombies_3/page_1.txt",
+    "id": "garg",
+    "stats": {
+      "hp": 2800,
+      "hpApproximate": true,
+      "damage": 8000,
+      "interval": 3,
+      "speed": 30
+    },
+    "conflicts": {}
+  },
+  {
+    "source": "Data/ExtractedWiki/Imp_Plants_vs_Zombies_3/page_1.txt",
+    "id": "imp",
+    "stats": {
+      "hp": 95,
+      "damage": 150,
+      "interval": 1,
+      "speed": 44
+    },
+    "conflicts": {}
+  },
+  {
+    "source": "Data/ExtractedWiki/Late_Boomer/page_1.txt",
+    "id": "lateboomer",
+    "stats": {
+      "hp": 270,
+      "damage": 3000,
+      "interval": 1,
+      "speed": 26
+    },
+    "conflicts": {}
+  },
+  {
+    "source": "Data/ExtractedWiki/Power_Walker/page_1.txt",
+    "id": "powerwalker",
+    "stats": {
+      "hp": 190,
+      "damage": 100,
+      "interval": 1,
+      "speed": 60
+    },
+    "conflicts": {}
+  }
+]
