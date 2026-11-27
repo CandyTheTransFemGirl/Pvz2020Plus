@@ -5,6 +5,7 @@ on:
     paths:
       - '**.mht'
       - '.github/workflows/extract-mht.yml'
+      - 'scripts/import_wiki.py'
 permissions:
   contents: write
 jobs:
@@ -42,10 +43,12 @@ jobs:
                       if not re.fullmatch(r'[a-z0-9]+',ext): continue
                       (out / f'image_{i}.{ext}').write_bytes(data)
           PY
+      - name: Import Almanac data
+        run: python scripts/import_wiki.py
       - name: Commit extracted files
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add Data/ExtractedWiki
+          git add Data/ExtractedWiki Data/wiki-import-report.json plants.json zombies.json locations.json
           git diff --cached --quiet || git commit -m "Extract saved wiki pages"
           git push
