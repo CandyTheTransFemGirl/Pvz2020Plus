@@ -16,9 +16,9 @@
       }
     },
     "wikiSource": "Data/ExtractedWiki/Basic_Zombie_Plants_vs_Zombies_3/page_1.txt",
-    "tier": 1,
     "locId": "ID_ZOMBIE_BROWNCOAT",
-    "location": "Player's House"
+    "location": "Player's House",
+    "rarity": "Common"
   },
   {
     "id": "cone",
@@ -30,9 +30,9 @@
     "damage": 100,
     "interval": 1,
     "speed": 26,
-    "tier": 1,
     "locId": "ID_ZOMBIE_CONEHEAD",
-    "location": "Player's House"
+    "location": "Player's House",
+    "rarity": "Common"
   },
   {
     "id": "bucket",
@@ -63,9 +63,9 @@
       }
     },
     "wikiSource": "Data/ExtractedWiki/Buckethead_Plants_vs_Zombies_3/page_1.txt",
-    "tier": 2,
     "locId": "ID_ZOMBIE_BUCKETHEAD",
-    "location": "Player's House"
+    "location": "Player's House",
+    "rarity": "Rare"
   },
   {
     "id": "flag",
@@ -89,9 +89,9 @@
       }
     },
     "wikiSource": "Data/ExtractedWiki/Flag_Zombie_Plants_vs_Zombies_3/page_1.txt",
-    "tier": 1,
     "locId": "ID_ZOMBIE_FLAG",
-    "location": "Player's House"
+    "location": "Player's House",
+    "rarity": "Rare"
   },
   {
     "id": "imp",
@@ -113,9 +113,9 @@
       }
     },
     "wikiSource": "Data/ExtractedWiki/Imp_Plants_vs_Zombies_3/page_1.txt",
-    "tier": 1,
     "locId": "ID_ZOMBIE_IMP",
-    "location": "Player's House"
+    "location": "Player's House",
+    "rarity": "Common"
   },
   {
     "id": "balloon",
@@ -146,9 +146,9 @@
       }
     },
     "wikiSource": "Data/ExtractedWiki/Balloon_Zombie_Plants_vs_Zombies_3/page_1.txt",
-    "tier": 2,
     "locId": "ID_ZOMBIE_BALLOONZOMBIE",
-    "location": "Taco Park"
+    "location": "Taco Park",
+    "rarity": "Rare"
   },
   {
     "id": "garg",
@@ -179,9 +179,9 @@
       }
     },
     "wikiSource": "Data/ExtractedWiki/Gargantuar_Plants_vs_Zombies_3/page_1.txt",
-    "tier": 3,
     "locId": "ID_ZOMBIE_GARGANTUAR",
-    "location": "Player's House"
+    "location": "Player's House",
+    "rarity": "Epic"
   },
   {
     "id": "lateboomer",
@@ -207,9 +207,9 @@
     "explosionDamage": 3000,
     "explosionArea": "3×3",
     "reworked": true,
-    "tier": 2,
     "locId": "ID_ZOMBIE_LATEBOOMER",
-    "location": "Player's House"
+    "location": "Player's House",
+    "rarity": "Epic"
   },
   {
     "id": "powerwalker",
@@ -231,8 +231,8 @@
       }
     },
     "wikiSource": "Data/ExtractedWiki/Power_Walker/page_1.txt",
-    "tier": 2,
     "locId": "ID_ZOMBIE_POWERWALKER",
-    "location": "Taco Park"
+    "location": "Taco Park",
+    "rarity": "Rare"
   }
 ]

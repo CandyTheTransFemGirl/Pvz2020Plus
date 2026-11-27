@@ -25,12 +25,12 @@
   ],
   "milestoneTokenBase": 100,
   "milestoneMultiplier": 2,
-  "plantRarityWeight": {
+  "fusion": false,
+  "statGrowth": 1.3,
+  "rarityWeight": {
     "Common": 1,
     "Rare": 2,
     "Epic": 3,
     "Legendary": 4
-  },
-  "fusion": false,
-  "statGrowth": 1.3
+  }
 }
