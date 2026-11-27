@@ -1,0 +1,7 @@
+{
+  "cone": {
+    "name": "Metal Cone",
+    "armor": 500,
+    "reduction": 3
+  }
+}
