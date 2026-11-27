@@ -114,5 +114,5 @@ for kind in ('plants','zombies'):
             filename=unquote(urlparse(url).path).lower()
             if 'portrait' in filename and norm(x['name']) in norm(filename):
                 candidates.add(path)
-        if len(candidates)==1:portraits[x['id']]=next(iter(candidates))
+        if len(candidates)==1 and not str(portraits.get(x['id'],'')).startswith('Data/MainGameAssets/'):portraits[x['id']]=next(iter(candidates))
 portrait_file.write_text(json.dumps(portraits,indent=2)+'\n')
