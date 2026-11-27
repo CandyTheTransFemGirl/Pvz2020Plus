@@ -75,8 +75,8 @@ for p in sorted(root.glob('*/page_*.txt')):
         if key=='davesworkshop':title="Dave's Workshop"
         if key=='savingslawnbank':title='Savings & Lawn Bank'
         def section(label):
-            parts=raw.split('\n'+label+'\n')
-            return parts[-1].split('\nStrategies\n')[0].split('\nGallery\n')[0].split('\nTrivia\n')[0].split('\nAssociated Zombies\n')[0].split('\nTrick\n')[0].split('\nAudio\n')[0].split('\nSeeds\n')[0].strip()
+            parts=raw.split('\nContents\n',1)[-1].split('\n'+label+'\n',1)
+            return parts[-1].split('\nSpecial Feature\n')[0].split('\nStrategies\n')[0].split('\nGallery\n')[0].split('\nTrivia\n')[0].split('\nAssociated Zombies\n')[0].split('\nTrick\n')[0].split('\nAudio\n')[0].split('\nSeeds\n')[0].strip()
         def names(label):
             lines=section(label).splitlines()
             idx=next((i for i,l in enumerate(lines) if l.endswith(':')),None)
