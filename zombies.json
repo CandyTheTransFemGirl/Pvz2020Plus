@@ -1,0 +1,22 @@
+[
+  {
+    "id": "basic",
+    "name": "Basic Zombie",
+    "hp": 190,
+    "brains": 25,
+    "damage": 100,
+    "interval": 1,
+    "speed": 26
+  },
+  {
+    "id": "cone",
+    "name": "Conehead Zombie",
+    "hp": 190,
+    "armor": 185,
+    "reduction": 10,
+    "brains": 50,
+    "damage": 100,
+    "interval": 1,
+    "speed": 26
+  }
+]
