@@ -1,1 +1,509 @@
-{}
+{
+  "fire_peashooter": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      0,
+      276,
+      172.8,
+      119
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "dogwood": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      0,
+      395,
+      172.8,
+      108
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "starfruit": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      0,
+      503,
+      172.8,
+      114
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "kalestorm": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      172.8,
+      503,
+      172.8,
+      114
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "aloe_vera": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      0,
+      617,
+      172.8,
+      112
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "garlic": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      172.8,
+      617,
+      172.8,
+      112
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "bamboo_shoots": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      0,
+      729,
+      172.8,
+      110
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "pushywillow": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      172.8,
+      729,
+      172.8,
+      110
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "pea": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      345.6,
+      729,
+      172.8,
+      110
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "gloom_shroom": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      0,
+      839,
+      172.8,
+      111
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "buttercup": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      172.8,
+      839,
+      172.8,
+      111
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "butternut_squash": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      345.6,
+      839,
+      172.8,
+      111
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "puff_shroom": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      0,
+      950,
+      172.8,
+      112
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "sawgrass": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      172.8,
+      950,
+      172.8,
+      112
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "spikeweed": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      345.6,
+      950,
+      172.8,
+      112
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "caramel_popcorn": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      518.4000000000001,
+      950,
+      172.8,
+      112
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "fairy_ring_mushroom": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      172.8,
+      1062,
+      172.8,
+      112
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "nut": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      345.6,
+      1062,
+      172.8,
+      112
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "shuffle_truffle": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      518.4000000000001,
+      1062,
+      172.8,
+      112
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "chard_guard": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      691.2,
+      1062,
+      172.8,
+      112
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "potato_mine": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      0,
+      1174,
+      172.8,
+      111
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "blockbuster": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      172.8,
+      1174,
+      172.8,
+      111
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "cabbage_pult": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      345.6,
+      1174,
+      172.8,
+      111
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "chomper": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      518.4000000000001,
+      1174,
+      172.8,
+      111
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "ragweed": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      691.2,
+      1174,
+      172.8,
+      111
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "squash": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      172.8,
+      1285,
+      172.8,
+      112
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "flak_seed": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      345.6,
+      1285,
+      172.8,
+      112
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "snow_pea": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      518.4000000000001,
+      1285,
+      172.8,
+      112
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "snapdragon": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      691.2,
+      1285,
+      172.8,
+      112
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "hydrangea": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      345.6,
+      1397,
+      172.8,
+      111
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "lemon_aid": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      518.4000000000001,
+      1397,
+      172.8,
+      111
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "pine_needler": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      172.8,
+      1508,
+      172.8,
+      112
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "lightning_reed": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      518.4000000000001,
+      1508,
+      172.8,
+      112
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "sweet_potato": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      691.2,
+      1508,
+      172.8,
+      112
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "melon_pult": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      0,
+      1620,
+      172.8,
+      108
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "kernel_pult": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      172.8,
+      1620,
+      172.8,
+      108
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "night_cap": {
+    "atlas": "Plant_Cards_Textures.webp",
+    "viewBox": [
+      518.4000000000001,
+      1620,
+      172.8,
+      108
+    ],
+    "sheet": [
+      864,
+      1728
+    ]
+  },
+  "basic": {
+    "atlas": "1280px-Zombie_Cards_Textures_2.webp",
+    "viewBox": [
+      243,
+      444,
+      80,
+      123
+    ],
+    "sheet": [
+      1248,
+      1248
+    ]
+  },
+  "cone": {
+    "atlas": "1280px-Zombie_Cards_Textures_2.webp",
+    "viewBox": [
+      80,
+      170,
+      81,
+      123
+    ],
+    "sheet": [
+      1248,
+      1248
+    ]
+  }
+}
