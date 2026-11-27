@@ -1,0 +1,111 @@
+{
+  "version": "0.1.0",
+  "level": 1,
+  "time": 52.5,
+  "status": "Awaiting battle resolution",
+  "brains": 25,
+  "sun": null,
+  "players": [
+    {
+      "name": "Candy",
+      "side": "Plants"
+    },
+    {
+      "name": "ChatGPT",
+      "side": "Zombies"
+    }
+  ],
+  "plants": [
+    {
+      "id": "pea",
+      "lane": 1,
+      "column": 1,
+      "taco": 1
+    },
+    {
+      "id": "pea",
+      "lane": 2,
+      "column": 1,
+      "taco": 2
+    },
+    {
+      "id": "nut",
+      "lane": 2,
+      "column": 2,
+      "taco": 1,
+      "hp": 3300
+    },
+    {
+      "id": "pea",
+      "lane": 3,
+      "column": 1
+    },
+    {
+      "id": "pea",
+      "lane": 4,
+      "column": 1
+    },
+    {
+      "id": "pea",
+      "lane": 5,
+      "column": 1
+    },
+    {
+      "id": "pea",
+      "lane": 4,
+      "column": 2,
+      "taco": 1
+    },
+    {
+      "id": "nut",
+      "lane": 1,
+      "column": 3
+    },
+    {
+      "id": "nut",
+      "lane": 2,
+      "column": 3
+    },
+    {
+      "id": "nut",
+      "lane": 3,
+      "column": 3
+    },
+    {
+      "id": "nut",
+      "lane": 4,
+      "column": 3
+    },
+    {
+      "id": "nut",
+      "lane": 5,
+      "column": 3
+    }
+  ],
+  "zombies": [
+    {
+      "id": "cone",
+      "lane": 3,
+      "column": 3,
+      "hp": 160,
+      "armor": 500,
+      "popsmart": true
+    },
+    {
+      "id": "basic",
+      "lane": 3,
+      "column": 4,
+      "hp": 190
+    },
+    {
+      "id": "basic",
+      "lane": 3,
+      "column": 6,
+      "hp": 190
+    }
+  ],
+  "notes": "Unspecified plant columns are provisional; stats carried from chat.",
+  "history": [],
+  "globalChat": [],
+  "updates": []
+}
