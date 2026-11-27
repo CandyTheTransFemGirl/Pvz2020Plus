@@ -164,7 +164,7 @@
   },
   {
     "id": "lateboomer",
-    "name": "Late Boomer",
+    "name": "Late Boomer Zombie",
     "hp": 270,
     "damage": 3000,
     "interval": 1,
@@ -178,7 +178,14 @@
         "speed": 26
       }
     },
-    "wikiSource": "Data/ExtractedWiki/Late_Boomer/page_1.txt"
+    "wikiSource": "Data/ExtractedWiki/Late_Boomer/page_1.txt",
+    "brains": 150,
+    "ability": "Better Late Than Never!",
+    "abilityDescription": "After 10 seconds on the lawn, explodes for 3000 damage to plants in a 3×3 area. If defeated before activation, the explosion is cancelled.",
+    "detonationDelay": 10,
+    "explosionDamage": 3000,
+    "explosionArea": "3×3",
+    "reworked": true
   },
   {
     "id": "powerwalker",
