@@ -17,7 +17,8 @@
     },
     "wikiSource": "Data/ExtractedWiki/Basic_Zombie_Plants_vs_Zombies_3/page_1.txt",
     "tier": 1,
-    "locId": "ID_ZOMBIE_BROWNCOAT"
+    "locId": "ID_ZOMBIE_BROWNCOAT",
+    "location": "Player's House"
   },
   {
     "id": "cone",
@@ -30,7 +31,8 @@
     "interval": 1,
     "speed": 26,
     "tier": 1,
-    "locId": "ID_ZOMBIE_CONEHEAD"
+    "locId": "ID_ZOMBIE_CONEHEAD",
+    "location": "Player's House"
   },
   {
     "id": "bucket",
@@ -62,7 +64,8 @@
     },
     "wikiSource": "Data/ExtractedWiki/Buckethead_Plants_vs_Zombies_3/page_1.txt",
     "tier": 2,
-    "locId": "ID_ZOMBIE_BUCKETHEAD"
+    "locId": "ID_ZOMBIE_BUCKETHEAD",
+    "location": "Player's House"
   },
   {
     "id": "flag",
@@ -87,7 +90,8 @@
     },
     "wikiSource": "Data/ExtractedWiki/Flag_Zombie_Plants_vs_Zombies_3/page_1.txt",
     "tier": 1,
-    "locId": "ID_ZOMBIE_FLAG"
+    "locId": "ID_ZOMBIE_FLAG",
+    "location": "Player's House"
   },
   {
     "id": "imp",
@@ -110,7 +114,8 @@
     },
     "wikiSource": "Data/ExtractedWiki/Imp_Plants_vs_Zombies_3/page_1.txt",
     "tier": 1,
-    "locId": "ID_ZOMBIE_IMP"
+    "locId": "ID_ZOMBIE_IMP",
+    "location": "Player's House"
   },
   {
     "id": "balloon",
@@ -142,7 +147,8 @@
     },
     "wikiSource": "Data/ExtractedWiki/Balloon_Zombie_Plants_vs_Zombies_3/page_1.txt",
     "tier": 2,
-    "locId": "ID_ZOMBIE_BALLOONZOMBIE"
+    "locId": "ID_ZOMBIE_BALLOONZOMBIE",
+    "location": "Taco Park"
   },
   {
     "id": "garg",
@@ -174,7 +180,8 @@
     },
     "wikiSource": "Data/ExtractedWiki/Gargantuar_Plants_vs_Zombies_3/page_1.txt",
     "tier": 3,
-    "locId": "ID_ZOMBIE_GARGANTUAR"
+    "locId": "ID_ZOMBIE_GARGANTUAR",
+    "location": "Player's House"
   },
   {
     "id": "lateboomer",
@@ -202,7 +209,7 @@
     "reworked": true,
     "tier": 2,
     "locId": "ID_ZOMBIE_LATEBOOMER",
-    "location": "Normal"
+    "location": "Player's House"
   },
   {
     "id": "powerwalker",
@@ -225,6 +232,7 @@
     },
     "wikiSource": "Data/ExtractedWiki/Power_Walker/page_1.txt",
     "tier": 2,
-    "locId": "ID_ZOMBIE_POWERWALKER"
+    "locId": "ID_ZOMBIE_POWERWALKER",
+    "location": "Taco Park"
   }
 ]
