@@ -1,0 +1,20 @@
+{
+  "types": [
+    "Normal",
+    "Hot",
+    "Earthy",
+    "Electric",
+    "Chilling"
+  ],
+  "strongAgainst": {
+    "Hot": "Earthy",
+    "Earthy": "Electric",
+    "Electric": "Chilling",
+    "Chilling": "Hot"
+  },
+  "multipliers": {
+    "strong": 3,
+    "weak": 0.5,
+    "neutral": 1
+  }
+}
