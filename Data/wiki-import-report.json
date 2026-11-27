@@ -1,5 +1,9 @@
 [
   {
+    "source": "Data/ExtractedWiki/BBQ_Beach/page_1.txt",
+    "status": "review: unclassified or no supported stats"
+  },
+  {
     "source": "Data/ExtractedWiki/Balloon_Zombie_Plants_vs_Zombies_3/page_1.txt",
     "id": "balloon",
     "stats": {
@@ -35,6 +39,22 @@
     "conflicts": {}
   },
   {
+    "source": "Data/ExtractedWiki/Category_Immorticia_minion/page_1.txt",
+    "status": "review: unclassified or no supported stats"
+  },
+  {
+    "source": "Data/ExtractedWiki/Category_Plants_vs_Zombies_3_bosses/page_1.txt",
+    "status": "review: unclassified or no supported stats"
+  },
+  {
+    "source": "Data/ExtractedWiki/Category_Rainbow_Glitz_minion/page_1.txt",
+    "status": "review: unclassified or no supported stats"
+  },
+  {
+    "source": "Data/ExtractedWiki/Dave_s_Workshop/page_1.txt",
+    "status": "review: unclassified or no supported stats"
+  },
+  {
     "source": "Data/ExtractedWiki/Flag_Zombie_Plants_vs_Zombies_3/page_1.txt",
     "id": "flag",
     "stats": {
@@ -59,6 +79,10 @@
     "conflicts": {}
   },
   {
+    "source": "Data/ExtractedWiki/Green_Screens_Theater/page_1.txt",
+    "status": "review: unclassified or no supported stats"
+  },
+  {
     "source": "Data/ExtractedWiki/Imp_Plants_vs_Zombies_3/page_1.txt",
     "id": "imp",
     "stats": {
@@ -68,6 +92,10 @@
       "speed": 44
     },
     "conflicts": {}
+  },
+  {
+    "source": "Data/ExtractedWiki/Jubilee_Nightclub/page_1.txt",
+    "status": "review: unclassified or no supported stats"
   },
   {
     "source": "Data/ExtractedWiki/Late_Boomer/page_1.txt",
@@ -81,6 +109,14 @@
     "conflicts": {}
   },
   {
+    "source": "Data/ExtractedWiki/Mulchburger_Fast_Food/page_1.txt",
+    "status": "review: unclassified or no supported stats"
+  },
+  {
+    "source": "Data/ExtractedWiki/Player_s_House_Plants_vs_Zombies_3/page_1.txt",
+    "status": "review: unclassified or no supported stats"
+  },
+  {
     "source": "Data/ExtractedWiki/Power_Walker/page_1.txt",
     "id": "powerwalker",
     "stats": {
@@ -90,5 +126,25 @@
       "speed": 60
     },
     "conflicts": {}
+  },
+  {
+    "source": "Data/ExtractedWiki/Savings_Lawn_Bank/page_1.txt",
+    "status": "review: unclassified or no supported stats"
+  },
+  {
+    "source": "Data/ExtractedWiki/Shallot_Graveyard/page_1.txt",
+    "status": "review: unclassified or no supported stats"
+  },
+  {
+    "source": "Data/ExtractedWiki/Silicorn_Lab/page_1.txt",
+    "status": "review: unclassified or no supported stats"
+  },
+  {
+    "source": "Data/ExtractedWiki/Sunnyfield_Farm/page_1.txt",
+    "status": "review: unclassified or no supported stats"
+  },
+  {
+    "source": "Data/ExtractedWiki/Taco_Park/page_1.txt",
+    "status": "review: unclassified or no supported stats"
   }
 ]
