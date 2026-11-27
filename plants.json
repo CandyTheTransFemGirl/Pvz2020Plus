@@ -1,0 +1,16 @@
+[
+  {
+    "id": "pea",
+    "name": "Peashooter",
+    "hp": 300,
+    "sun": 3,
+    "damage": 15,
+    "interval": 1.5
+  },
+  {
+    "id": "nut",
+    "name": "Wall-nut",
+    "hp": 4000,
+    "sun": 2
+  }
+]
