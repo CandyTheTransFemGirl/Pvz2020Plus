@@ -5,12 +5,232 @@
     "hp": 300,
     "sun": 3,
     "damage": 15,
-    "interval": 1.5
+    "interval": 1.5,
+    "rarity": "Common",
+    "dps": 10,
+    "cooldown": 5
   },
   {
     "id": "nut",
     "name": "Wall-nut",
     "hp": 4000,
-    "sun": 2
+    "sun": 2,
+    "rarity": "Common"
+  },
+  {
+    "id": "puff_shroom",
+    "name": "Puff-shroom",
+    "rarity": "Common",
+    "hp": 300,
+    "sun": 0,
+    "damage": 14,
+    "interval": 1.2,
+    "dps": 11.2,
+    "cooldown": 5,
+    "range": 3.8,
+    "healthDecayPercent": 3
+  },
+  {
+    "id": "buttercup",
+    "name": "Buttercup",
+    "rarity": "Common"
+  },
+  {
+    "id": "garlic",
+    "name": "Garlic",
+    "rarity": "Common"
+  },
+  {
+    "id": "potato_mine",
+    "name": "Potato Mine",
+    "rarity": "Common"
+  },
+  {
+    "id": "pushywillow",
+    "name": "Pushywillow",
+    "rarity": "Common"
+  },
+  {
+    "id": "chard_guard",
+    "name": "Chard Guard",
+    "rarity": "Common"
+  },
+  {
+    "id": "spikeweed",
+    "name": "Spikeweed",
+    "rarity": "Common"
+  },
+  {
+    "id": "cabbage_pult",
+    "name": "Cabbage-pult",
+    "rarity": "Common"
+  },
+  {
+    "id": "kernel_pult",
+    "name": "Kernel-pult",
+    "rarity": "Common"
+  },
+  {
+    "id": "bonk_choy",
+    "name": "Bonk Choy",
+    "rarity": "Common"
+  },
+  {
+    "id": "caramel_popcorn",
+    "name": "Caramel Popcorn",
+    "rarity": "Common"
+  },
+  {
+    "id": "lightning_reed",
+    "name": "Lightning Reed",
+    "rarity": "Common"
+  },
+  {
+    "id": "melon_pult",
+    "name": "Melon-pult",
+    "rarity": "Common",
+    "hp": 600,
+    "sun": 10,
+    "damage": 120,
+    "interval": 3.5,
+    "dps": 34.3,
+    "cooldown": 10,
+    "rindPieces": 8,
+    "rindDamagePercent": 25
+  },
+  {
+    "id": "shuffle_truffle",
+    "name": "Shuffle Truffle",
+    "rarity": "Rare"
+  },
+  {
+    "id": "squash",
+    "name": "Squash",
+    "rarity": "Rare"
+  },
+  {
+    "id": "blockbuster",
+    "name": "Blockbuster",
+    "rarity": "Rare"
+  },
+  {
+    "id": "butternut_squash",
+    "name": "Butternut Squash",
+    "rarity": "Rare"
+  },
+  {
+    "id": "ragweed",
+    "name": "Ragweed",
+    "rarity": "Rare"
+  },
+  {
+    "id": "sawgrass",
+    "name": "Sawgrass",
+    "rarity": "Rare"
+  },
+  {
+    "id": "fire_peashooter",
+    "name": "Fire Peashooter",
+    "rarity": "Rare"
+  },
+  {
+    "id": "pine_needler",
+    "name": "Pine Needler",
+    "rarity": "Rare"
+  },
+  {
+    "id": "snow_pea",
+    "name": "Snow Pea",
+    "rarity": "Rare"
+  },
+  {
+    "id": "bamboo_shoots",
+    "name": "Bamboo Shoots",
+    "rarity": "Rare"
+  },
+  {
+    "id": "night_cap",
+    "name": "Night Cap",
+    "rarity": "Rare",
+    "hp": 300,
+    "sun": 7,
+    "damage": 100,
+    "interval": 8,
+    "dps": 12.5,
+    "cooldown": 10,
+    "targetsPierced": 4
+  },
+  {
+    "id": "aloe_vera",
+    "name": "Aloe Vera",
+    "rarity": "Epic"
+  },
+  {
+    "id": "hydrangea",
+    "name": "Hydrangea",
+    "rarity": "Epic"
+  },
+  {
+    "id": "sweet_potato",
+    "name": "Sweet Potato",
+    "rarity": "Epic"
+  },
+  {
+    "id": "dogwood",
+    "name": "Dogwood",
+    "rarity": "Epic"
+  },
+  {
+    "id": "chomper",
+    "name": "Chomper",
+    "rarity": "Epic"
+  },
+  {
+    "id": "flak_seed",
+    "name": "Flak Seed",
+    "rarity": "Epic"
+  },
+  {
+    "id": "gravitree",
+    "name": "Gravitree",
+    "rarity": "Epic"
+  },
+  {
+    "id": "gloom_shroom",
+    "name": "Gloom-shroom",
+    "rarity": "Epic",
+    "hp": 300,
+    "sun": 6,
+    "damage": 20,
+    "interval": 0.7,
+    "dps": 30,
+    "cooldown": 10
+  },
+  {
+    "id": "lemon_aid",
+    "name": "Lemon-Aid",
+    "rarity": "Epic"
+  },
+  {
+    "id": "snapdragon",
+    "name": "Snapdragon",
+    "rarity": "Epic"
+  },
+  {
+    "id": "starfruit",
+    "name": "Starfruit",
+    "rarity": "Epic"
+  },
+  {
+    "id": "fairy_ring_mushroom",
+    "name": "Fairy Ring Mushroom",
+    "rarity": "Legendary",
+    "maxCopiesOnLawn": 1
+  },
+  {
+    "id": "kalestorm",
+    "name": "Kalestorm",
+    "rarity": "Legendary",
+    "maxCopiesOnLawn": 1
   }
 ]
