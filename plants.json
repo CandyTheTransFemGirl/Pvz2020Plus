@@ -8,14 +8,16 @@
     "interval": 1.5,
     "rarity": "Common",
     "dps": 10,
-    "cooldown": 5
+    "cooldown": 5,
+    "locId": "ID_PLANT_PEASHOOTER"
   },
   {
     "id": "nut",
     "name": "Wall-nut",
     "hp": 4000,
     "sun": 2,
-    "rarity": "Common"
+    "rarity": "Common",
+    "locId": "ID_PLANT_WALLNUT"
   },
   {
     "id": "puff_shroom",
@@ -28,62 +30,74 @@
     "dps": 11.2,
     "cooldown": 5,
     "range": 3.8,
-    "healthDecayPercent": 3
+    "healthDecayPercent": 3,
+    "locId": "ID_PLANT_PUFFSHROOM"
   },
   {
     "id": "buttercup",
     "name": "Buttercup",
-    "rarity": "Common"
+    "rarity": "Common",
+    "locId": "ID_PLANT_BUTTERCUP"
   },
   {
     "id": "garlic",
     "name": "Garlic",
-    "rarity": "Common"
+    "rarity": "Common",
+    "locId": "ID_PLANT_GARLIC"
   },
   {
     "id": "potato_mine",
     "name": "Potato Mine",
-    "rarity": "Common"
+    "rarity": "Common",
+    "locId": "ID_PLANT_POTATOMINE"
   },
   {
     "id": "pushywillow",
     "name": "Pushywillow",
-    "rarity": "Common"
+    "rarity": "Common",
+    "locId": "ID_PLANT_PUSHYWILLOW"
   },
   {
     "id": "chard_guard",
     "name": "Chard Guard",
-    "rarity": "Common"
+    "rarity": "Common",
+    "locId": "ID_PLANT_CHARDGUARD"
   },
   {
     "id": "spikeweed",
     "name": "Spikeweed",
-    "rarity": "Common"
+    "rarity": "Common",
+    "locId": "ID_PLANT_SPIKEWEED"
   },
   {
     "id": "cabbage_pult",
     "name": "Cabbage-pult",
-    "rarity": "Common"
+    "rarity": "Common",
+    "locId": "ID_PLANT_CABBAGEPULT"
   },
   {
     "id": "kernel_pult",
     "name": "Kernel-pult",
-    "rarity": "Common"
+    "rarity": "Common",
+    "locId": "ID_PLANT_KERNELPULT"
   },
   {
     "id": "bonk_choy",
     "name": "Bonk Choy",
-    "rarity": "Common"
+    "rarity": "Common",
+    "locId": "ID_PLANT_BONKCHOY"
   },
   {
     "id": "caramel_popcorn",
     "name": "Caramel Popcorn",
-    "rarity": "Common"
+    "rarity": "Common",
+    "locId": "ID_PLANT_CARAMELPOPCORN"
   },
   {
     "id": "lightning_reed",
     "name": "Lightning Reed",
-    "rarity": "Common"
+    "rarity": "Common",
+    "locId": "ID_PLANT_LIGHTNINGREED"
   },
   {
     "id": "melon_pult",
@@ -96,57 +110,68 @@
     "dps": 34.3,
     "cooldown": 10,
     "rindPieces": 8,
-    "rindDamagePercent": 25
+    "rindDamagePercent": 25,
+    "locId": "ID_PLANT_MELONPULT"
   },
   {
     "id": "shuffle_truffle",
     "name": "Shuffle Truffle",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "locId": "ID_PLANT_SHUFFLETRUFFLE"
   },
   {
     "id": "squash",
     "name": "Squash",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "locId": "ID_PLANT_SQUASH"
   },
   {
     "id": "blockbuster",
     "name": "Blockbuster",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "locId": "ID_PLANT_BLOCKBUSTER"
   },
   {
     "id": "butternut_squash",
     "name": "Butternut Squash",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "locId": "ID_PLANT_BUTTERNUTSQUASH"
   },
   {
     "id": "ragweed",
     "name": "Ragweed",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "locId": "ID_PLANT_RAGWEED"
   },
   {
     "id": "sawgrass",
     "name": "Sawgrass",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "locId": "ID_PLANT_SAWGRASS"
   },
   {
     "id": "fire_peashooter",
     "name": "Fire Peashooter",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "locId": "ID_PLANT_FIREPEASHOOTER"
   },
   {
     "id": "pine_needler",
     "name": "Pine Needler",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "locId": "ID_PLANT_PINENEEDLER"
   },
   {
     "id": "snow_pea",
     "name": "Snow Pea",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "locId": "ID_PLANT_SNOWPEA"
   },
   {
     "id": "bamboo_shoots",
     "name": "Bamboo Shoots",
-    "rarity": "Rare"
+    "rarity": "Rare",
+    "locId": "ID_PLANT_BAMBOOSHOOTS"
   },
   {
     "id": "night_cap",
@@ -158,42 +183,50 @@
     "interval": 8,
     "dps": 12.5,
     "cooldown": 10,
-    "targetsPierced": 4
+    "targetsPierced": 4,
+    "locId": "ID_PLANT_NIGHTCAP"
   },
   {
     "id": "aloe_vera",
     "name": "Aloe Vera",
-    "rarity": "Epic"
+    "rarity": "Epic",
+    "locId": "ID_PLANT_ALOEVERA"
   },
   {
     "id": "hydrangea",
     "name": "Hydrangea",
-    "rarity": "Epic"
+    "rarity": "Epic",
+    "locId": "ID_PLANT_HYDRANGEA"
   },
   {
     "id": "sweet_potato",
     "name": "Sweet Potato",
-    "rarity": "Epic"
+    "rarity": "Epic",
+    "locId": "ID_PLANT_SWEETPOTATO"
   },
   {
     "id": "dogwood",
     "name": "Dogwood",
-    "rarity": "Epic"
+    "rarity": "Epic",
+    "locId": "ID_PLANT_DOGWOOD"
   },
   {
     "id": "chomper",
     "name": "Chomper",
-    "rarity": "Epic"
+    "rarity": "Epic",
+    "locId": "ID_PLANT_CHOMPER"
   },
   {
     "id": "flak_seed",
     "name": "Flak Seed",
-    "rarity": "Epic"
+    "rarity": "Epic",
+    "locId": "ID_PLANT_FLAKSEED"
   },
   {
     "id": "gravitree",
     "name": "Gravitree",
-    "rarity": "Epic"
+    "rarity": "Epic",
+    "locId": "ID_PLANT_GRAVITREE"
   },
   {
     "id": "gloom_shroom",
@@ -204,33 +237,39 @@
     "damage": 20,
     "interval": 0.7,
     "dps": 30,
-    "cooldown": 10
+    "cooldown": 10,
+    "locId": "ID_PLANT_GLOOMSHROOM"
   },
   {
     "id": "lemon_aid",
     "name": "Lemon-Aid",
-    "rarity": "Epic"
+    "rarity": "Epic",
+    "locId": "ID_PLANT_LEMONAID"
   },
   {
     "id": "snapdragon",
     "name": "Snapdragon",
-    "rarity": "Epic"
+    "rarity": "Epic",
+    "locId": "ID_PLANT_SNAPDRAGON"
   },
   {
     "id": "starfruit",
     "name": "Starfruit",
-    "rarity": "Epic"
+    "rarity": "Epic",
+    "locId": "ID_PLANT_STARFRUIT"
   },
   {
     "id": "fairy_ring_mushroom",
     "name": "Fairy Ring Mushroom",
     "rarity": "Legendary",
-    "maxCopiesOnLawn": 1
+    "maxCopiesOnLawn": 1,
+    "locId": "ID_PLANT_FAIRYRINGMUSHROOM"
   },
   {
     "id": "kalestorm",
     "name": "Kalestorm",
     "rarity": "Legendary",
-    "maxCopiesOnLawn": 1
+    "maxCopiesOnLawn": 1,
+    "locId": "ID_PLANT_KALESTORM"
   }
 ]
