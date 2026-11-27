@@ -40,10 +40,28 @@ for p in sorted(root.glob('*/page_*.txt')):
             if kind and stats:
                 x={'id':re.sub(r'[^a-z0-9]+','_',name.lower()).strip('_'),'name':name}
                 db[kind].append(x);matches=[(kind,x)]
+        # Repeated stat labels in the Almanac can represent multiple level tabs.
+        original=raw[sections[-1].end():]
+        original=re.split(r'\n(?:Strategies|Gallery|Trivia)\n',original)[0]
+        header=re.match(r'^\s*((?:Level \d+\s*\n)+)',original)
+        levels={}
+        if header:
+            tabs=re.findall(r'Level (\d+)',header[1])
+            chunks=original[header.end():].split('Effective Plants:')
+            for level,chunk in zip(tabs,chunks):
+                values={}
+                for label,field in fields.items():
+                    m=re.search(r'^'+re.escape(label)+r'\s*\n([^\n]+)',chunk,re.M|re.I)
+                    if m and (v:=number(m[1].strip())) is not None:
+                        values[field]=v
+                        if field=='hp' and 'K' in m[1].upper():values['hpApproximate']=True
+                if values:levels[level]=values
+        if stats:levels.setdefault('1',stats)
         for kind,x in matches:
             if kind=='locations':continue
             conflicts={k:{'existing':x[k],'source':v} for k,v in stats.items() if k in x and x[k]!=v}
-            for k,v in stats.items():x.setdefault(k,v)
+            for k,v in levels.get('1',stats).items():x[k]=v
+            for level,values in levels.items():x.setdefault('levelStats',{}).setdefault(level,{}).update(values)
             x['wikiSource']=str(p)
             report.append({'source':str(p),'id':x['id'],'stats':stats,'conflicts':conflicts})
         if matches:continue
