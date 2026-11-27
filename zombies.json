@@ -18,5 +18,93 @@
     "damage": 100,
     "interval": 1,
     "speed": 26
+  },
+  {
+    "id": "bucket",
+    "name": "Buckethead",
+    "hp": 190,
+    "damage": 100,
+    "interval": 1,
+    "speed": 26,
+    "armor": 450,
+    "reduction": 10,
+    "traits": [
+      "Armored"
+    ]
+  },
+  {
+    "id": "flag",
+    "name": "Flag Zombie",
+    "hp": 190,
+    "damage": 100,
+    "interval": 1,
+    "speed": 26,
+    "speedBuff": 30,
+    "element": "Normal",
+    "traits": [
+      "Support"
+    ]
+  },
+  {
+    "id": "imp",
+    "name": "Imp",
+    "hp": 95,
+    "damage": 150,
+    "interval": 1,
+    "speed": 44,
+    "element": "Normal",
+    "traits": [
+      "Fast"
+    ]
+  },
+  {
+    "id": "balloon",
+    "name": "Balloon Zombie",
+    "hp": 230,
+    "damage": 100,
+    "interval": 1,
+    "speed": 26,
+    "flyingSpeed": 30,
+    "element": "Hot",
+    "traits": [
+      "Flying"
+    ]
+  },
+  {
+    "id": "garg",
+    "name": "Gargantuar",
+    "hp": 2800,
+    "damage": 8000,
+    "interval": 3,
+    "speed": 30,
+    "hpApproximate": true,
+    "element": "Normal",
+    "traits": [
+      "Brute",
+      "Crushing",
+      "Imp Thrower",
+      "Minesweeper"
+    ]
+  },
+  {
+    "id": "lateboomer",
+    "name": "Late Boomer",
+    "hp": 270,
+    "damage": 3000,
+    "interval": 1,
+    "speed": 26,
+    "element": "Normal"
+  },
+  {
+    "id": "powerwalker",
+    "name": "Power Walker",
+    "hp": 190,
+    "damage": 100,
+    "interval": 1,
+    "speed": 60,
+    "element": "Electric",
+    "traits": [
+      "Fast"
+    ]
   }
 ]
