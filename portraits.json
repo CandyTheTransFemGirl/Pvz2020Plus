@@ -467,8 +467,8 @@
       1728
     ]
   },
-  "basic": "Data/MainGameAssets/Zombies/Browncoat_Zombie_PvZ3_portrait.png",
-  "cone": "Data/MainGameAssets/Zombies/Conehead_PvZ3_portrait.png",
+  "basic": "Data/MainGameAssets/Zombies/Browncoat_Zombie3_HD.png",
+  "cone": "Data/MainGameAssets/Zombies/Conehead3_HD_(Female).png",
   "lateboomer": "Data/ExtractedWiki/Late_Boomer/image_9.webp",
   "powerwalker": "Data/ExtractedWiki/Power_Walker/image_14.webp",
   "bonk_choy": {
