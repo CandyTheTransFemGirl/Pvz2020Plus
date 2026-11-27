@@ -22,10 +22,16 @@
   "ID_ZOMBIE_GARGANTUAR_LOCATION": "Unassigned",
   "ID_ZOMBIE_LATEBOOMER_NAME": "Late Boomer Zombie",
   "ID_ZOMBIE_LATEBOOMER_GROUP": "Tier 2",
-  "ID_ZOMBIE_LATEBOOMER_LOCATION": "Unassigned",
+  "ID_ZOMBIE_LATEBOOMER_LOCATION": "Normal",
   "ID_ZOMBIE_LATEBOOMER_ABILITY_NAME": "Better Late Than Never!",
   "ID_ZOMBIE_LATEBOOMER_ABILITY_DESC": "After 10 seconds on the lawn, explodes for 3000 damage to plants in a 3×3 area. If defeated before activation, the explosion is cancelled.",
   "ID_ZOMBIE_POWERWALKER_NAME": "Power Walker",
   "ID_ZOMBIE_POWERWALKER_GROUP": "Tier 2",
-  "ID_ZOMBIE_POWERWALKER_LOCATION": "Unassigned"
+  "ID_ZOMBIE_POWERWALKER_LOCATION": "Unassigned",
+  "ID_ZOMBIE_FLAG_ELEMENT": "Normal",
+  "ID_ZOMBIE_IMP_ELEMENT": "Normal",
+  "ID_ZOMBIE_BALLOONZOMBIE_ELEMENT": "Hot",
+  "ID_ZOMBIE_GARGANTUAR_ELEMENT": "Normal",
+  "ID_ZOMBIE_LATEBOOMER_ELEMENT": "Normal",
+  "ID_ZOMBIE_POWERWALKER_ELEMENT": "Electric"
 }
