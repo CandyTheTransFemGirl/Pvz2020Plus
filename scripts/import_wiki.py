@@ -65,14 +65,37 @@ for p in sorted(root.glob('*/page_*.txt')):
             x['wikiSource']=str(p)
             report.append({'source':str(p),'id':x['id'],'stats':stats,'conflicts':conflicts})
         if matches:continue
-    # Location articles are indexed only when explicitly uploaded in a location folder.
-    if any(norm(q.stem.split(' - ')[0])==norm(p.parent.name.replace('_',' ')) for q in Path('Data/Websites/Locations').rglob('*.mht')):
-        if not matches:
-            x={'id':re.sub(r'[^a-z0-9]+','_',name.lower()).strip('_'),'name':name}
+    # Classify town blocks by article structure, regardless of upload folder.
+    if 'Associated Zombies\n' in raw and 'Special Feature\n' in raw and 'Unlocked after\n' in raw:
+        header=raw.split('\nContents\n')[0]
+        m=re.search(r'Unlocked after\s*([\s\S]*?)(?:<<|Blocks)',header)
+        floor=re.search(r'Devour Tower\s*-?\s*(?:Floor\s*)?(\d+)',m[1]) if m else None
+        title=name
+        if key=='playershouse':title="Player's House"
+        if key=='davesworkshop':title="Dave's Workshop"
+        if key=='savingslawnbank':title='Savings & Lawn Bank'
+        def section(label):
+            parts=raw.split('\n'+label+'\n')
+            return parts[-1].split('\nStrategies\n')[0].split('\nGallery\n')[0].split('\nTrivia\n')[0].split('\nAssociated Zombies\n')[0].split('\nTrick\n')[0].split('\nAudio\n')[0].split('\nSeeds\n')[0].strip()
+        def names(label):
+            lines=section(label).splitlines()
+            idx=next((i for i,l in enumerate(lines) if l.endswith(':')),None)
+            return [l for l in lines[idx+1:] if l.strip()] if idx is not None else []
+        x=next((x for x in db['locations'] if norm(x['name'])==key),None)
+        if x is None:
+            x={'id':re.sub(r'[^a-z0-9]+','_',title.lower()).strip('_'),'name':title}
             db['locations'].append(x)
-        else:x=matches[0][1]
-        x['wikiSource']=str(p)
-        report.append({'source':str(p),'status':'location indexed; details require review'})
+        x.update(wikiSource=str(p),description=section('Description'),associatedZombies=names('Associated Zombies'),seedRewards=names('Seeds'))
+        if floor:x['unlockFloor']=int(floor[1])
+        trick=re.search(r'\nTrick\n([^\n]+)',header)
+        if trick:x['trick']=trick[1]
+        report.append({'source':str(p),'status':'location imported'})
+    elif p.parent.name.startswith('Category_'):
+        report.append({'source':str(p),'status':'category reference; not an individual character'})
     else:report.append({'source':str(p),'status':'review: unclassified or no supported stats'})
+for x in db['zombies']+db['plants']:
+    x.pop('hpApproximate',None)
+    for v in x.get('levelStats',{}).values():v.pop('hpApproximate',None)
+db['locations'].sort(key=lambda x:x.get('unlockFloor',999))
 for k,p in files.items():p.write_text(json.dumps(db[k],indent=2,ensure_ascii=False)+'\n')
 Path('Data/wiki-import-report.json').write_text(json.dumps(report,indent=2,ensure_ascii=False)+'\n')
