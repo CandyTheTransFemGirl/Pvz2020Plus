@@ -201,7 +201,8 @@
     "explosionArea": "3×3",
     "reworked": true,
     "tier": 2,
-    "locId": "ID_ZOMBIE_LATEBOOMER"
+    "locId": "ID_ZOMBIE_LATEBOOMER",
+    "location": "Normal"
   },
   {
     "id": "powerwalker",
