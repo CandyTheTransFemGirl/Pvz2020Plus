@@ -15,7 +15,9 @@
         "speed": 26
       }
     },
-    "wikiSource": "Data/ExtractedWiki/Basic_Zombie_Plants_vs_Zombies_3/page_1.txt"
+    "wikiSource": "Data/ExtractedWiki/Basic_Zombie_Plants_vs_Zombies_3/page_1.txt",
+    "tier": 1,
+    "locId": "ID_ZOMBIE_BROWNCOAT"
   },
   {
     "id": "cone",
@@ -26,7 +28,9 @@
     "brains": 50,
     "damage": 100,
     "interval": 1,
-    "speed": 26
+    "speed": 26,
+    "tier": 1,
+    "locId": "ID_ZOMBIE_CONEHEAD"
   },
   {
     "id": "bucket",
@@ -56,7 +60,9 @@
         "armor": 760
       }
     },
-    "wikiSource": "Data/ExtractedWiki/Buckethead_Plants_vs_Zombies_3/page_1.txt"
+    "wikiSource": "Data/ExtractedWiki/Buckethead_Plants_vs_Zombies_3/page_1.txt",
+    "tier": 2,
+    "locId": "ID_ZOMBIE_BUCKETHEAD"
   },
   {
     "id": "flag",
@@ -79,7 +85,9 @@
         "speedBuff": 30
       }
     },
-    "wikiSource": "Data/ExtractedWiki/Flag_Zombie_Plants_vs_Zombies_3/page_1.txt"
+    "wikiSource": "Data/ExtractedWiki/Flag_Zombie_Plants_vs_Zombies_3/page_1.txt",
+    "tier": 1,
+    "locId": "ID_ZOMBIE_FLAG"
   },
   {
     "id": "imp",
@@ -100,7 +108,9 @@
         "speed": 44
       }
     },
-    "wikiSource": "Data/ExtractedWiki/Imp_Plants_vs_Zombies_3/page_1.txt"
+    "wikiSource": "Data/ExtractedWiki/Imp_Plants_vs_Zombies_3/page_1.txt",
+    "tier": 1,
+    "locId": "ID_ZOMBIE_IMP"
   },
   {
     "id": "balloon",
@@ -130,7 +140,9 @@
         "flyingSpeed": 30
       }
     },
-    "wikiSource": "Data/ExtractedWiki/Balloon_Zombie_Plants_vs_Zombies_3/page_1.txt"
+    "wikiSource": "Data/ExtractedWiki/Balloon_Zombie_Plants_vs_Zombies_3/page_1.txt",
+    "tier": 2,
+    "locId": "ID_ZOMBIE_BALLOONZOMBIE"
   },
   {
     "id": "garg",
@@ -160,7 +172,9 @@
         "speed": 30
       }
     },
-    "wikiSource": "Data/ExtractedWiki/Gargantuar_Plants_vs_Zombies_3/page_1.txt"
+    "wikiSource": "Data/ExtractedWiki/Gargantuar_Plants_vs_Zombies_3/page_1.txt",
+    "tier": 3,
+    "locId": "ID_ZOMBIE_GARGANTUAR"
   },
   {
     "id": "lateboomer",
@@ -185,7 +199,9 @@
     "detonationDelay": 10,
     "explosionDamage": 3000,
     "explosionArea": "3×3",
-    "reworked": true
+    "reworked": true,
+    "tier": 2,
+    "locId": "ID_ZOMBIE_LATEBOOMER"
   },
   {
     "id": "powerwalker",
@@ -206,6 +222,8 @@
         "speed": 60
       }
     },
-    "wikiSource": "Data/ExtractedWiki/Power_Walker/page_1.txt"
+    "wikiSource": "Data/ExtractedWiki/Power_Walker/page_1.txt",
+    "tier": 2,
+    "locId": "ID_ZOMBIE_POWERWALKER"
   }
 ]
