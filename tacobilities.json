@@ -1,0 +1,13 @@
+{
+  "pea": {
+    "name": "Repeater",
+    "projectiles": [
+      2,
+      3,
+      4
+    ]
+  },
+  "nut": {
+    "status": "Unverified"
+  }
+}
